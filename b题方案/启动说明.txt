@@ -1,0 +1,25 @@
+=== B题 碳化硅外延层厚度 程序运行说明 ===
+
+文件列表：
+  b题_碳化硅外延层厚度.py  -- 主程序（双光束+多光束干涉计算）
+  B题_数学模型.md           -- 完整数学模型文档
+  run.bat                    -- Windows启动脚本
+
+运行方式（任选其一）：
+
+1. 在VS Code终端中：
+   cd D:\python_work\建模\B题方案
+   python b题_碳化硅外延层厚度.py
+
+2. 双击 run.bat 文件
+
+3. 在命令提示符中：
+   python D:\python_work\建模\B题方案\b题_碳化硅外延层厚度.py
+
+需要的Python库：
+  pip install numpy pandas scipy matplotlib openpyxl
+
+程序输出：
+  - 控制台：各材料各角度的厚度、R²、多光束判定结果
+  - 碳化硅SiC_analysis.png（4张子图）
+  - 硅Si_analysis.png（4张子图）
